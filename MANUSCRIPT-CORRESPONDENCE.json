@@ -1,0 +1,50 @@
+{
+  "verified_source_commit": "119c4152cc4c0df33979ce6d92a72d9796a4a534",
+  "verified_source_sha256": "261f2c761db932fbb084393772a64298db60af962d0b2c2930f2bb147962927b",
+  "publication_source_sha256": "441e0a248acaa760222ec0a7c16c860cdc6e36afac6d33ce77e79d222e42280d",
+  "mathematical_sections_sha256": "f121343d5e3b5f49b404aca8af748d9e41e55cfeb25852f1731f38271ea5c140",
+  "mathematical_sections_unchanged": false,
+  "numbered_statement_and_proof_line_numbers_unchanged": false,
+  "verified_lean_and_build_files_unchanged": false,
+  "verified_lean_and_build_file_count": 1242,
+  "editorial_changes": [
+    "Update the Lean-verification status in the AI-use statement.",
+    "Add an appendix subsection with the two unfolded main Lean declarations and reproduction instructions.",
+    "Extend the appendix heading and opening to include Lean verification.",
+    "Add the mathlib citation.",
+    "Subsequent notation, terminology and exposition revisions throughout the manuscript.",
+    "Use p consistently in the path-augmentation overview.",
+    "Credit Thomason for the dense-minor result, retaining the Bollobas-Thomason formulation.",
+    "Identify the small-graph numerical script as an ancillary program."
+  ],
+  "comparison_region": "From \\section{Introduction} through the end of Section 12, stopping before \\begin{thebibliography}.",
+  "comparison_region_hash_policy": "SHA256 of the exact UTF-8 source slice, including the start marker and excluding the end marker.",
+  "lean_proof_declarations_and_build_configuration_unchanged": true,
+  "source_line_reference_policy": "proof-map.json line numbers and VERIFICATION-STATUS.json source fingerprints refer to the pinned verified_source_commit, not to the revised publication source.",
+  "correspondence_updated_date": "2026-12-04",
+  "reviewed_manuscript_base_commit": "3bdba71794d412e19bf64c8a01316ae2f5463fe4",
+  "comparison_summary": "The revised manuscript retains the numbered statement labels. Statement and proof changes comprise notation and terminology revisions, valid specialisations of the deletion statements, exposition changes and corrected attribution. The main theorem constants remain 200 and 219.",
+  "lean_documentation_changes": [
+    "Correct the stale main-theorem status comment in HadwigerConstant.lean.",
+    "Correct the stale main-theorem status comment in HadwigerConstant/Audit.lean.",
+    "Correct the stale comment in HadwigerConstant/Graph/WoodExtremalInput.lean, which described the extremal input as unproved; it is proved as HadwigerConstant.Graph.woodExtremal_verified.",
+    "Correct the stale comment in HadwigerConstant/Graph/FractionalDualBound.lean, which described strong duality and rational optimality as unproved; they are proved in FractionalStrongDuality and RationalFractionalColoring."
+  ],
+  "numbered_statement_count": 66,
+  "numbered_statement_labels_unchanged": true,
+  "numbered_statement_texts_changed": 38,
+  "comment_only_lean_module_changes": {
+    "HadwigerConstant.Graph.WoodExtremalInput": {
+      "verified_sha256": "7fb5c8ff486f6233b9cc4fd56be00366ae740aba98f6e779b63dd642524c2327",
+      "current_sha256": "5d3b88604b4564ac73c351f2bdb9d66173c7534d3f52c073512d656025c2cd4d"
+    },
+    "HadwigerConstant.Graph.FractionalDualBound": {
+      "verified_sha256": "e43c94465c673a37660cca33f84391de18105c631ba71421e5265ccf780eb543",
+      "current_sha256": "a73bb5ef4168b58df8b968e5b3bf6b2b052097c2835b1d36d81d4489b168cfa7"
+    }
+  },
+  "arxiv_distribution_changes": [
+    "Exclude the development-only .gitignore file, which arXiv removes as a hidden file.",
+    "Refresh the publication source fingerprint after the Overleaf source-line wrapping change."
+  ]
+}

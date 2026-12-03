@@ -1,0 +1,15 @@
+{
+  "source_repository_commit": "9ef81380171308d6c2b4b111b38085f5f37a72cc",
+  "source_directory": "anc",
+  "source_manifest_sha256": "0de1b22e828d5b27cacd0bd2c35fc7c189893abdbaf0998039e47e0fa9c105f8",
+  "pdf_file": "main.pdf",
+  "pdf_sha256": "26590a0f0d5871a5463b5108b25a619c74e6b7097160d4b6c4b07ae8f87c1b3b",
+  "publication_date": "2026-12-04",
+  "changes_for_github": [
+    "Add the paper PDF.",
+    "Add the repository title and PDF link to README.md.",
+    "Add .gitignore for generated build files and numerical outputs.",
+    "Refresh SOURCE-MANIFEST.json for the GitHub package."
+  ],
+  "lean_sources_unchanged": true
+}

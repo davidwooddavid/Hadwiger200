@@ -1,0 +1,6 @@
+.lake/
+.cache/
+.DS_Store
+__pycache__/
+hadwiger-200-check.json
+hadwiger-smallgraphs-check.json
