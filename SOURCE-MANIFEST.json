@@ -1,8 +1,8 @@
 {
   "checked_build_finished_utc": "2026-11-18T09:40:59.008808+00:00",
   "files": {
-    ".gitignore": "6c54e1ca14b28abfed24a8ad0a62348732fb9540acf29ff6c05971942a0cad34",
-    "HadwigerConstant.lean": "520f739764e34844a94563bf5162b343c900f7139e5cfd528be9f7edfdf3c479",
+    ".gitignore": "4c6d6d6caa7eaa83cfa3c73100fd8a039a7726a2bd5ca489bee9ce8e731b8e5d",
+    "Hadwiger200.lean": "520f739764e34844a94563bf5162b343c900f7139e5cfd528be9f7edfdf3c479",
     "HadwigerConstant/Arithmetic/Assembly.lean": "875fed3e0b0640c07a6389ab9c2d3334aa9a658ef1d65babee6045909d90db15",
     "HadwigerConstant/Arithmetic/DegreeLinkedBounds.lean": "cdfe5f2859498938bf94bebb01df83a57b7acd25c90d39bd99fe1704959c9f0f",
     "HadwigerConstant/Arithmetic/DistrictParameters.lean": "164135c01f9740c1f21625526c40c5cc00c50612244bda1d5735793cbe84da3e",
@@ -1251,16 +1251,16 @@
     "HadwigerConstant/WoodExtremal/Vendor/Theorem.lean": "773a60c432da4e74fa02414b02920e627cd0d0ad3433e6852a32144de197bf1f",
     "HadwigerConstant/WoodExtremal/Vendor/Thr12.lean": "9208e0333034f908e63d909710a9d2628de6b2d236e075f2e99079a838126046",
     "HadwigerConstant/WoodExtremal/Vendor/Threshold.lean": "530458a6a6dbb88035888efe1e0dca506bd5690843213af3d811971bac7ae071",
-    "MANUSCRIPT-CORRESPONDENCE.json": "151eddf0bd57df78b20eed844864ee3df83c2fa5d141d1b5338a744df26cc6db",
-    "PUBLICATION.json": "d9bcf918f42dd8a62540c6f89b71b3b584d2142d641906d706789d0ac152738c",
-    "README.md": "5afdac7245b271219b28d26b7274ee3c4a90364bc47263eaeb564299e64aeed0",
+    "MANUSCRIPT-CORRESPONDENCE.json": "30c05ebcea8f5a5d2ce1327b7502648978c347d1e81270b5e240e25ba27fe2b1",
+    "PUBLICATION.json": "9657cc71975d3fa4d61facec27cc72ac7e1ebf2104662b56d26ecd45f7d7b853",
+    "README.md": "85a8823602a45c66c2ccaf849d283acb93d67851ced8891a77ace71d574614b8",
     "VERIFICATION-STATUS.json": "a9dda41689ac9157653a39d0bfa0ddadd782fac17f093b31214d56e1db5dda7a",
     "hadwiger-200-check.py": "8d7aa4e88403a49dfa115c89c373a85622232b702e8cc488b529ee37e4873fb0",
-    "hadwiger-smallgraphs-check.py": "8539a766affcde8a7f5517934cb53c38858589a04952c15bf15b9abaa3bf7da4",
+    "hadwiger-200-smallgraphs-check.py": "8539a766affcde8a7f5517934cb53c38858589a04952c15bf15b9abaa3bf7da4",
     "lake-manifest.json": "8d6e20920c6e15ab202d98237390558f76a72314e3dc981c076a1326376f7b31",
-    "lakefile.toml": "58b99be6159fef6ef310f96ae200868e917635bc3ce7ed130420af0bbfe37dc2",
+    "lakefile.toml": "e4d0059bdfae6b97ba0acb71bf9eaa2bd6d2852744cb744bb4f3ee1c78cdca81",
     "lean-toolchain": "8e3538e0ab5f81a3ee04927d8838c8c674e0e112838b4b3ce87ec218143276af",
-    "main.pdf": "67e23e249d59144ce3d1cb91a8448ec1ec1d0a0dcc09b509372a023b12ccf394",
+    "main.pdf": "5d776d015db9dd9182e25b95852e416169f14f98f1f7f4d6b77d39acf321d798",
     "proof-map.json": "e54ebc00caecbd0d5c9f71396000621aa40fd8b2bc12a0af3b64935d6fd9dee4"
   },
   "distribution_updated_date": "2026-12-04"

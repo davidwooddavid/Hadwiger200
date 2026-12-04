@@ -1,15 +1,17 @@
 {
-  "source_repository_commit": "f1eb10a7fce2a6f7f633e27d6773f3a5c9faa614",
+  "source_repository_commit": "546cbcab9d5daf3fb4adc2f8c4cfe784d0fedab6",
   "source_directory": "anc",
-  "source_manifest_sha256": "8989f66b66de23df632840be78893c64dc19f5f3e603ad9b76eabbf93fb41d5b",
+  "source_manifest_sha256": "3e08e9b9256b4fd0ae1cd51398bebe15e1333487c0e6569b6d597c5003c5ddee",
   "pdf_file": "main.pdf",
-  "pdf_sha256": "67e23e249d59144ce3d1cb91a8448ec1ec1d0a0dcc09b509372a023b12ccf394",
+  "pdf_sha256": "5d776d015db9dd9182e25b95852e416169f14f98f1f7f4d6b77d39acf321d798",
   "publication_date": "2026-12-04",
   "changes_for_github": [
     "Add the paper PDF.",
     "Add the repository title and PDF link to README.md.",
     "Add .gitignore for generated build files and numerical outputs.",
-    "Refresh SOURCE-MANIFEST.json for the GitHub package."
+    "Refresh SOURCE-MANIFEST.json for the GitHub package.",
+    "Rename only the top-level entry file HadwigerConstant.lean to Hadwiger200.lean and adjust the build target. All Lean source contents and theorem namespaces are unchanged.",
+    "Rename hadwiger-smallgraphs-check.py to hadwiger-200-smallgraphs-check.py."
   ],
   "lean_sources_unchanged": true
 }

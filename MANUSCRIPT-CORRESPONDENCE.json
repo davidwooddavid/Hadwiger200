@@ -1,7 +1,7 @@
 {
   "verified_source_commit": "119c4152cc4c0df33979ce6d92a72d9796a4a534",
   "verified_source_sha256": "261f2c761db932fbb084393772a64298db60af962d0b2c2930f2bb147962927b",
-  "publication_source_sha256": "db603ea99853a1810a943ca9c7dc4d4e878013677a42d50b9ea342081f21d860",
+  "publication_source_sha256": "3a39ec61ad4e9c77d4a7b58836685cb27bb1853a6b3a5c304919fcb76d542742",
   "mathematical_sections_sha256": "f121343d5e3b5f49b404aca8af748d9e41e55cfeb25852f1731f38271ea5c140",
   "mathematical_sections_unchanged": false,
   "numbered_statement_and_proof_line_numbers_unchanged": false,
@@ -17,11 +17,12 @@
     "Credit Thomason for the dense-minor result, retaining the Bollobas-Thomason formulation.",
     "Identify the small-graph numerical script as an ancillary program.",
     "Replace arXiv ancillary availability statements with the public GitHub verification repository URL.",
-    "Preserve the latest Overleaf title and AI-statement layout edits during the GitHub publication merge."
+    "Preserve the latest Overleaf title and AI-statement layout edits during the GitHub publication merge.",
+    "Rename the small-graph numerical script to hadwiger-200-smallgraphs-check.py."
   ],
   "comparison_region": "From \\section{Introduction} through the end of Section 12, stopping before \\begin{thebibliography}.",
   "comparison_region_hash_policy": "SHA256 of the exact UTF-8 source slice, including the start marker and excluding the end marker.",
-  "lean_proof_declarations_and_build_configuration_unchanged": true,
+  "lean_proof_declarations_and_build_configuration_unchanged": false,
   "source_line_reference_policy": "proof-map.json line numbers and VERIFICATION-STATUS.json source fingerprints refer to the pinned verified_source_commit, not to the revised publication source.",
   "correspondence_updated_date": "2026-12-04",
   "reviewed_manuscript_base_commit": "3bdba71794d412e19bf64c8a01316ae2f5463fe4",
@@ -48,5 +49,12 @@
   "arxiv_distribution_changes": [
     "Exclude the development-only .gitignore file, which arXiv removes as a hidden file.",
     "Refresh the publication source fingerprint after the Overleaf source-line wrapping change."
-  ]
+  ],
+  "lean_proof_declarations_unchanged": true,
+  "github_entry_file_rename": {
+    "from": "HadwigerConstant.lean",
+    "to": "Hadwiger200.lean",
+    "source_contents_unchanged": true,
+    "theorem_namespaces_unchanged": true
+  }
 }

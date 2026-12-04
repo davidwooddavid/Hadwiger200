@@ -37,7 +37,7 @@ locks mathlib and its dependencies. The mathlib revision is
 The first build requires internet access to fetch these dependencies and caches.
 Generated .lake files are build cache and are outside the source manifest.
 
-HadwigerConstant.lean imports every checked project module and the complete
+Hadwiger200.lean imports every checked project module and the complete
 axiom audit. The audit rejects admitted proofs and mathematical axioms beyond
 the standard Lean logical axioms propext, Classical.choice and Quot.sound.
 Targets.lean defines the two main propositions. Their proved status is recorded
@@ -60,7 +60,9 @@ the main theorems as unproved. The other two, in
 HadwigerConstant/Graph/WoodExtremalInput.lean and
 HadwigerConstant/Graph/FractionalDualBound.lean, described results proved
 elsewhere in the project as unproved. Only comment text changed. The proof
-declarations and the build configuration are unchanged.
+declarations are unchanged. The entry filename and corresponding build target
+are now Hadwiger200.lean and Hadwiger200. The theorem namespaces and the
+remaining Lean source filenames are unchanged.
 MANUSCRIPT-CORRESPONDENCE.json lists these changes, with the verified and
 current hashes of the two modules whose hashes VERIFICATION-STATUS.json records.
 
@@ -93,7 +95,7 @@ same licence as the arXiv submission.
 The two numerical scripts named in the appendix are included in this directory.
 They use Python 3 and its standard library. From this directory, run:
 
-    python3 hadwiger-smallgraphs-check.py
+    python3 hadwiger-200-smallgraphs-check.py
     python3 hadwiger-200-check.py
 
 Each script writes its JSON certificate beside itself. The small-graph script
