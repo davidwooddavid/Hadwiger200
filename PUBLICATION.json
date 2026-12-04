@@ -1,9 +1,9 @@
 {
-  "source_repository_commit": "a37c924d7f76f2c9de97db6126356db91098b771",
+  "source_repository_commit": "f1eb10a7fce2a6f7f633e27d6773f3a5c9faa614",
   "source_directory": "anc",
-  "source_manifest_sha256": "b5f4c94a9832eef9bc757dd8b9750a7715e678662b72a8ce6424f3f5837ad98c",
+  "source_manifest_sha256": "8989f66b66de23df632840be78893c64dc19f5f3e603ad9b76eabbf93fb41d5b",
   "pdf_file": "main.pdf",
-  "pdf_sha256": "3246c1f30d7f5048a11f6c6475985e1e48a3858bff351743831b88e12b01b6f9",
+  "pdf_sha256": "67e23e249d59144ce3d1cb91a8448ec1ec1d0a0dcc09b509372a023b12ccf394",
   "publication_date": "2026-12-04",
   "changes_for_github": [
     "Add the paper PDF.",

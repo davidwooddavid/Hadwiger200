@@ -1,7 +1,7 @@
 {
   "verified_source_commit": "119c4152cc4c0df33979ce6d92a72d9796a4a534",
   "verified_source_sha256": "261f2c761db932fbb084393772a64298db60af962d0b2c2930f2bb147962927b",
-  "publication_source_sha256": "b1ced25d73066f890a754126621d1f114970ef05b481a804a90f0fa5886dd136",
+  "publication_source_sha256": "db603ea99853a1810a943ca9c7dc4d4e878013677a42d50b9ea342081f21d860",
   "mathematical_sections_sha256": "f121343d5e3b5f49b404aca8af748d9e41e55cfeb25852f1731f38271ea5c140",
   "mathematical_sections_unchanged": false,
   "numbered_statement_and_proof_line_numbers_unchanged": false,
@@ -16,7 +16,8 @@
     "Use p consistently in the path-augmentation overview.",
     "Credit Thomason for the dense-minor result, retaining the Bollobas-Thomason formulation.",
     "Identify the small-graph numerical script as an ancillary program.",
-    "Replace arXiv ancillary availability statements with the public GitHub verification repository URL."
+    "Replace arXiv ancillary availability statements with the public GitHub verification repository URL.",
+    "Preserve the latest Overleaf title and AI-statement layout edits during the GitHub publication merge."
   ],
   "comparison_region": "From \\section{Introduction} through the end of Section 12, stopping before \\begin{thebibliography}.",
   "comparison_region_hash_policy": "SHA256 of the exact UTF-8 source slice, including the start marker and excluding the end marker.",
