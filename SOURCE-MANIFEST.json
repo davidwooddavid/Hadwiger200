@@ -1251,8 +1251,8 @@
     "HadwigerConstant/WoodExtremal/Vendor/Theorem.lean": "773a60c432da4e74fa02414b02920e627cd0d0ad3433e6852a32144de197bf1f",
     "HadwigerConstant/WoodExtremal/Vendor/Thr12.lean": "9208e0333034f908e63d909710a9d2628de6b2d236e075f2e99079a838126046",
     "HadwigerConstant/WoodExtremal/Vendor/Threshold.lean": "530458a6a6dbb88035888efe1e0dca506bd5690843213af3d811971bac7ae071",
-    "MANUSCRIPT-CORRESPONDENCE.json": "f5e97b66d25efaad0948bfbd547a57d9476053385b56c64b14e63dc95f6d58bf",
-    "PUBLICATION.json": "c9aa6fe52db20f4c91567195321c1574df5d810bef44ec308e27d8fbf3fac7fc",
+    "MANUSCRIPT-CORRESPONDENCE.json": "41fb91ec373de29c2a19bc3d1d5e0b35d1d15b36cf4ac2d312e5c2ae7de6ca9f",
+    "PUBLICATION.json": "f26b85b43cb0344106dca6dedaaaf352f1ca83e629db07d9461ce3c6aadd10b0",
     "README.md": "5afdac7245b271219b28d26b7274ee3c4a90364bc47263eaeb564299e64aeed0",
     "VERIFICATION-STATUS.json": "a9dda41689ac9157653a39d0bfa0ddadd782fac17f093b31214d56e1db5dda7a",
     "hadwiger-200-check.py": "8d7aa4e88403a49dfa115c89c373a85622232b702e8cc488b529ee37e4873fb0",
@@ -1260,7 +1260,7 @@
     "lake-manifest.json": "8d6e20920c6e15ab202d98237390558f76a72314e3dc981c076a1326376f7b31",
     "lakefile.toml": "58b99be6159fef6ef310f96ae200868e917635bc3ce7ed130420af0bbfe37dc2",
     "lean-toolchain": "8e3538e0ab5f81a3ee04927d8838c8c674e0e112838b4b3ce87ec218143276af",
-    "main.pdf": "26590a0f0d5871a5463b5108b25a619c74e6b7097160d4b6c4b07ae8f87c1b3b",
+    "main.pdf": "3246c1f30d7f5048a11f6c6475985e1e48a3858bff351743831b88e12b01b6f9",
     "proof-map.json": "e54ebc00caecbd0d5c9f71396000621aa40fd8b2bc12a0af3b64935d6fd9dee4"
   },
   "distribution_updated_date": "2026-12-04"
