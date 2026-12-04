@@ -2,9 +2,6 @@ name = "hadwigerconstant"
 version = "0.1.0"
 defaultTargets = ["Hadwiger200"]
 
-[[lean_lib]]
-name = "HadwigerConstant"
-
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"

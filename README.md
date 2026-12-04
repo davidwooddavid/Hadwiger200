@@ -10,7 +10,7 @@ The two main theorems have been verified.
 This directory is a standalone source project. It follows the manuscript proof
 and uses mathlib. The exact main theorems are
 `HadwigerConstant.ordinary_main` and `HadwigerConstant.list_main` in
-[HadwigerConstant/Main.lean](HadwigerConstant/Main.lean). They prove chi(G) <= 200 * had(G) and
+[Hadwiger200/Main.lean](Hadwiger200/Main.lean). They prove chi(G) <= 200 * had(G) and
 chi_list(G) <= 219 * had(G) for every finite simple graph, including the null
 graph. The list result includes arbitrary colour palettes.
 
@@ -57,12 +57,12 @@ VERIFICATION-STATUS.json continue to identify the pinned verified snapshot.
 The current correspondence records the comparison with the revised manuscript.
 Four Lean documentation comments have since been corrected. Two described
 the main theorems as unproved. The other two, in
-HadwigerConstant/Graph/WoodExtremalInput.lean and
-HadwigerConstant/Graph/FractionalDualBound.lean, described results proved
+Hadwiger200/Graph/WoodExtremalInput.lean and
+Hadwiger200/Graph/FractionalDualBound.lean, described results proved
 elsewhere in the project as unproved. Only comment text changed. The proof
 declarations are unchanged. The entry filename and corresponding build target
-are now Hadwiger200.lean and Hadwiger200. The theorem namespaces and the
-remaining Lean source filenames are unchanged.
+are now Hadwiger200.lean and Hadwiger200. The source directory is named
+Hadwiger200. The theorem namespaces and mathematical proofs are unchanged.
 MANUSCRIPT-CORRESPONDENCE.json lists these changes, with the verified and
 current hashes of the two modules whose hashes VERIFICATION-STATUS.json records.
 
@@ -81,11 +81,11 @@ VERIFICATION-STATUS.json.
 ## Licence
 
 The vendored directories keep their own licences.
-HadwigerConstant/NorinSteiner/Vendor contains code of Norin and Steiner under
+Hadwiger200/NorinSteiner/Vendor contains code of Norin and Steiner under
 the Apache License 2.0, whose text is in SOURCE-LICENSE-Apache-2.0.txt there.
 Its SOURCE.md and PROVENANCE.json describe the changes made.
-HadwigerConstant/WoodExtremal/Vendor and
-HadwigerConstant/NorinSteiner/Vendor/WoodTweaking contain Lean developments by
+Hadwiger200/WoodExtremal/Vendor and
+Hadwiger200/NorinSteiner/Vendor/WoodTweaking contain Lean developments by
 D. R. Wood, a co-author of this paper, who permits their redistribution here.
 The remaining files were written for this paper and are distributed under the
 same licence as the arXiv submission.
@@ -111,3 +111,9 @@ When main.tex is in this directory or its parent directory, also run:
 This option compares the displayed numerical claims and both reservation tables
 with the certificate. The checks without this option do not require main.tex.
 SOURCE-MANIFEST.json includes the hashes of both scripts.
+
+The current module-path prefix is `Hadwiger200`. The theorem namespace remains
+`HadwigerConstant`. Historical module paths and fingerprints in the pinned
+verification records retain the original prefix. Current source hashes are in
+SOURCE-MANIFEST.json. This folder rename was checked by comparing the original
+and current sources and resolving imports. The verification was not rebuilt.

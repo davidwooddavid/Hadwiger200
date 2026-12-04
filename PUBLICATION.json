@@ -11,7 +11,9 @@
     "Add .gitignore for generated build files and numerical outputs.",
     "Refresh SOURCE-MANIFEST.json for the GitHub package.",
     "Rename only the top-level entry file HadwigerConstant.lean to Hadwiger200.lean and adjust the build target. All Lean source contents and theorem namespaces are unchanged.",
-    "Rename hadwiger-smallgraphs-check.py to hadwiger-200-smallgraphs-check.py."
+    "Rename hadwiger-smallgraphs-check.py to hadwiger-200-smallgraphs-check.py.",
+    "Rename the source folder HadwigerConstant to Hadwiger200, updating only module imports and audit module-path filters. No theorem namespace or mathematical proof changes. No Lean rebuild."
   ],
-  "lean_sources_unchanged": true
+  "lean_sources_unchanged": false,
+  "lean_mathematical_proofs_and_theorem_namespaces_unchanged": true
 }

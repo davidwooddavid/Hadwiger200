@@ -56,5 +56,14 @@
     "to": "Hadwiger200.lean",
     "source_contents_unchanged": true,
     "theorem_namespaces_unchanged": true
+  },
+  "github_source_folder_rename": {
+    "from": "HadwigerConstant",
+    "to": "Hadwiger200",
+    "module_import_paths_updated": true,
+    "audit_module_path_filters_updated": true,
+    "theorem_namespaces_unchanged": true,
+    "mathematical_proofs_unchanged": true,
+    "verification_rebuilt": false
   }
 }
